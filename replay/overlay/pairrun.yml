@@ -7,12 +7,13 @@
 version: 1
 
 app:
-  build: npx --yes pnpm@12.3.4 install --frozen-lockfile && npx --yes pnpm@12.3.4 build
-  start: APP_SECRET=pairrun-test-only npx --yes pnpm@12.3.4 start  # must listen on $PORT
+  # perf/pnpm.sh runs the pnpm each commit expects (the replay spans months of commits).
+  build: perf/pnpm.sh install --frozen-lockfile && perf/pnpm.sh build
+  start: APP_SECRET=pairrun-test-only perf/pnpm.sh exec next start  # must listen on $PORT
   services: docker-compose.pairrun-db.yml  # backing services only (the database)
   ready: /api/heartbeat  # polled until it answers 200
   # The seed runs with a fixed random sequence and clock (perf/fixed-seed.mjs), so both sides get the same data.
-  seed: npx --yes pnpm@12.3.4 db:migrate && NODE_OPTIONS="--import=$PWD/perf/fixed-seed.mjs" npx --yes pnpm@12.3.4 db:seed
+  seed: perf/seed.sh
   database:
     service: db  # Postgres 15+: reset between runs, queries counted
     url_env: DATABASE_URL  # pairrun sets it to each side's database
