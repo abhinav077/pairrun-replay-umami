@@ -3,13 +3,13 @@
   "pr": "4257",
   "base": "c7515ff230e9fb74cca7f9757ff180a2cf038046",
   "merged": "bbe105524dac79f7002077e1fcdb3aea7fce8fca",
-  "b": "134929f37993ba5ea3e8add824c4a65ccf10a337",
-  "p": "ff7aac36256b5da8bd6bbd20b5c1bbfe2b2d381d",
-  "outcome": "error",
-  "exitCode": "3",
+  "b": "2100c816b01576c0da749a30f2759b8fe26e7262",
+  "p": "75d3b31f1025a08ca600ca2479b9b149f05bed57",
+  "outcome": "inconclusive",
+  "exitCode": "2",
   "mode": "full",
-  "cpu": "Intel(R) Xeon(R) 6975P-C",
-  "run": "49396114457",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "49399143495",
   "attempt": "1",
-  "finished": "2026-12-14T21:24:38Z"
+  "finished": "2026-12-14T21:48:32Z"
 }
