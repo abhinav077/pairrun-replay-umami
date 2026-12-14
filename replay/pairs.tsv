@@ -1,0 +1,105 @@
+pr4791	4791	60f209ab8c4ed28a816ca8308ee2b59b667afbba	cc276daa2fb3198445fed336a3921cbbbe9ea357	fix(ci): make CI portable for fork contributors
+pr4691	4691	950c101a71524fc10af1f207435e1cb604483458	14b6fc8f85dac2ed829c4793f8a98e464f32cacf	fix: end list sparklines at now instead of the end of today
+pr4795	4795	6dffd71e1436c8778cce64dd4a936ee24c64cd9c	950c101a71524fc10af1f207435e1cb604483458	perf: run event stats and comparison queries concurrently
+pr4723	4723	c4779fe25c58d374905e3c6f564973cc44817bec	6dffd71e1436c8778cce64dd4a936ee24c64cd9c	chore: escape backslashes in ClickHouse string literals and restrict cd-cloud permissions
+pr4814	4814	5311f013dd73267a8a914c322acd24535370a220	c4779fe25c58d374905e3c6f564973cc44817bec	feat(i18n): add Tajik translation
+pr4713	4713	d200f1a6a1eb74f2d4ffa8f0f20b93a35bb1b7fc	5311f013dd73267a8a914c322acd24535370a220	fix: format views with thousands separator in expanded metrics table
+pr4811	4811	c4dd78b023e34137faebb28c0ca19ae1e21128d3	63dc734edd367ffa7d72d447586b26e3f60c82b4	fix: keep hours and days in short durations when they aren't in the format list
+pr4738	4738	22ca8380f2ef8a7f2b9eb96f987cdc6a7538984f	c4dd78b023e34137faebb28c0ca19ae1e21128d3	fix(schema): bound eventType and paging params to the int32 range
+pr4765	4765	128a73d1df4fdd5f6dab39ab84e5c0308a7635c3	22ca8380f2ef8a7f2b9eb96f987cdc6a7538984f	fix(heatmaps): stop the preview oscillating when the canvas scrollbar toggles
+pr4746	4746	fa4b9d5c93dbeda8dba8d9499a2fa8545d8b3267	128a73d1df4fdd5f6dab39ab84e5c0308a7635c3	Fix mobile filter field menu cutting off its last items
+pr4750	4750	cb1e3b5058334eb4071ff36e3e9fc079c1dbbfdc	fa4b9d5c93dbeda8dba8d9499a2fa8545d8b3267	fix: keep weekly traffic labels on one line
+pr4774	4774	59ab30002daa38620c176f9740a8676ec3a77b76	cb1e3b5058334eb4071ff36e3e9fc079c1dbbfdc	fix: disconnect Prisma at the end of check-db so the container starts 10s sooner
+pr4786	4786	3727e37645de43e73c34cfcfbaefca1081168e8e	59ab30002daa38620c176f9740a8676ec3a77b76	fix: show the API error message when its code has no translation
+pr4748	4748	5e1c5e6365a3793095a67dc2f232d88fa037a4f2	3727e37645de43e73c34cfcfbaefca1081168e8e	fix(timezone): add remaining legacy picker aliases to TIMEZONE_LEGACY
+pr4694	4694	1bb08d58ec51dc97658a439ead303ff54a1f7434	5e1c5e6365a3793095a67dc2f232d88fa037a4f2	Prevent expanded metrics requests without a metric type
+pr4832	4832	8c88831a53b672acbd25041213bd660e222d8ac1	19fc7618b4b34c453e2c4174fcc19354f460902b	chore: remove unused imports in WebsiteHeader and WorldMap
+pr4841	4841	f19fa006c9f8511760aae9fc78f1a3684902c77f	edc793870c535c21963a553119fdcb1b3f9d6d8d	fix(heatmaps): stop scaling vertical coordinates by horizontal width ratio
+pr4846	4846	dbd4ebc84bc955a049015f7e1f0afcd4cae2172b	f19fa006c9f8511760aae9fc78f1a3684902c77f	fix(i18n): Japanese funnel, filter, revenue, team and 2FA strings
+pr4767	4767	403807fb429ffd15633e5f0784d5d9a37b9f5f57	dbd4ebc84bc955a049015f7e1f0afcd4cae2172b	fix: preserve configured Docker bind address
+pr4823	4823	1cf3962e26551e1c74b67740ee97704fc0008a04	f734634f96bf13d841c5fc2acf9e6b7a9e0cd950	fix(teams): prevent duplicate memberships using serializable transactions
+pr4828	4828	71013156b2ef03b3a331632cd48822f410d0299e	ae27915941f545464f2360a16a85f9991993f07a	fix(websites): accept single-label hostnames
+pr4816	4816	feb20a9da325a28890f84b7bd8fac92a4a158348	71013156b2ef03b3a331632cd48822f410d0299e	Fix Event properties percentages when a property has more than 100 values
+pr4822	4822	825b4335e5c536d4eae291b462f58e73a2b3b914	feb20a9da325a28890f84b7bd8fac92a4a158348	fix(events): keep trailing digits of a property name in property filters
+pr4813	4813	dba4e4e3ae2e6eb2c4aef8896ca6daa8e9be6d07	a1d465f73ebdc41534b42d78776944107475c851	Add an Event properties board component that breaks down a custom event by one of its properties
+pr4643	4643	1b12ce8b08196b79ad7b0913973e6f52de51c0ee	dba4e4e3ae2e6eb2c4aef8896ca6daa8e9be6d07	fix(i18n): use Galician locale for dates
+pr4789	4789	babaa3afee2a4f2617614a847cc1b2c9c0ddb225	1b12ce8b08196b79ad7b0913973e6f52de51c0ee	fix(i18n): stop formatting Urdu and Sinhala dates in Ukrainian and Indonesian
+pr4635	4635	b272ba87809de4909aff182931fba2275a0d0dd3	babaa3afee2a4f2617614a847cc1b2c9c0ddb225	fix(i18n): correct Russian translation of Breakdown
+pr4737	4737	e9f47d1b85049d98c72dd534c13f57a878a85533	84018587be7096957146184bf7ddc0586486e7bb	fix: keep typed search text when a slow search navigation lands
+pr4724	4724	f2dcafe3cb90ad17e9eb2f308e2ad9a43d408ccc	935f851c07fa276e5478d6b8fb26f1bb0de24749	fix(tracker): discard LCP and FCP for background tab loads (#4720)
+pr4708	4708	8520b5f2e6b39dcded37a4191f339b38df37ab10	92ef8deeaa41a6aa0373dc61da7948779ea53326	fix: return 404 for unknown share ids on GET and DELETE /api/share/id/{shareId}
+pr4626	4626	166d11544e4f331fba613ab3b80d220142c92461	df3520163487de0f8bda9be300369f788ef912c8	Show session referrer in Session Overview
+pr4652	4652	7c26273b0002379217633af5083f361afebd6c8f	d6b31c7d76960d5339acfabbb4bb599ff9b42bc6	Fix: Add active user indicator to Realtime activity log
+pr4648	4648	8f167e21f7415285c124576a19d6a815e6676823	27d503724b681fdd55fcacaf7f314c7bda4f94c4	Fix heatmap snapshot height being set by a single tall outlier click
+pr4654	4654	9c1c4c010593f8a78d07a28c845054609305d69c	8f167e21f7415285c124576a19d6a815e6676823	feat(settings): move password change to security settings
+pr4669	4669	b5ea7583a089ce818394f56a08fc2701353d5373	3709db725a9008da18f21dce5bd8c5d8991fe8d6	fix(clickhouse): qualify revenue session filter and search columns
+pr4682	4682	0eddc974c761e9fbfd85860041fec0cf857c520a	b5ea7583a089ce818394f56a08fc2701353d5373	fix(admin): show the team owner in the admin teams list
+pr4712	4712	a9ee64c3be1441e1ad0d56c09dd77982494d545e	a0e3086c6a3d9e9a47ae43418fdaf017d199e163	fix: drop the Redis cache of a link or pixel when it is updated or deleted
+pr4690	4690	a7d603974d4fa396de0bdfb3e562bb209c9d5c78	36ae38948dcdcebb31660b2d51d8056adaaab132	fix(reports): parse retention cohort dates with parseBackendDate to prevent timezone shift
+pr4687	4687	c790ba80b55c4263c5e0a5f8051ebecba141ae98	a7d603974d4fa396de0bdfb3e562bb209c9d5c78	fix(reports): sort journey step entries by total visitor count
+pr4696	4696	bf5e9d9446fce1e9f3668d2045e739562aa6b26d	c790ba80b55c4263c5e0a5f8051ebecba141ae98	fix(reports): control ComboBox value in LookupField to prevent clearing custom wildcard paths (#4695)
+pr4714	4714	a19f5a09b617774ea3a54da5c0bbd518dd41de6c	39f7274eb76d868e34182fc6da10ec531503d318	fix: resolve South Sudan and Antarctica as Unknown on the traffic map
+pr4692	4692	dedfcb252490f62ddd28ed7ebacd45164e7203db	7c4f681c80bcf9192343343dff323618c9851978	fix(reports): prevent RangeError on unselected or invalid custom date range (#4670)
+pr4673	4673	2b482785e31741c0ceee66a314d1cc3816983b55	db5f78950770bdde13da47037f5afd43bb90e1df	fix: manage focus in the two-factor login flow
+pr4711	4711	f3fd6b9d65cc50966ce9154ee3e88b5a0b095fd2	d882f59a6e21141b8b2f0f48374c4c29584578dd	Fix password change returning 500 when user no longer exists
+pr4658	4658	dc2b51d5714eca4dae8bc2897d84cb10a17ea10f	047051bfed8f5cb5495b1e3c11d731e30eec871d	fix: move long numbers to the next unit when they round up
+pr4660	4660	9218b6a3a5d2dcb6cc1d5f749b58ad7ef2a23801	dc2b51d5714eca4dae8bc2897d84cb10a17ea10f	fix: bump next to 16.4.2 and react/react-dom to 19.3.1 for security advisories
+pr4389	4389	6df7eeb36f4e308f700cb12848ce4f08d4b9025e	214cff898c309c27437658a26e82263301aa529b	Update URL validation logic in LinkEditForm
+pr4611	4611	fc677b60964a58a3f2a23830b5849bf02f16474b	55381eaf7e336db08f1d13885cf4d3de8ab19e27	Add TRUSTED_PROXIES for client IP detection behind multiple proxies
+pr4585	4585	97d393e30125f33ca581825294b1741a3da3820a	f19eb2eaff3c6e5b0fb592b6e71406839251ea04	fix: reuse anonymous session on identify to prevent split visits
+pr4598	4598	a8d399c0f717f651f61bec920751d5a4506db990	d7c24bdfdecfe023ca396087d7bb198f4e389e49	fix: remove Dockerfile from .dockerignore
+pr4419	4419	a27667888a99c4e7f828f9ae96bcd313a110e989	a8d399c0f717f651f61bec920751d5a4506db990	fix(events): keep the selected property when switching events
+pr4478	4478	bc865562fc9f2b3fa8c5d26f9fc15711e20ad867	97adaafe92d545e08ad4d322ad94798e9aa58203	fix(reports): count only rows that have a value for the selected metric
+pr4597	4597	55d719d1f129a817de6a677510d1a4dfbc82fef9	bc865562fc9f2b3fa8c5d26f9fc15711e20ad867	fix: include null values in negative regex filters
+pr4592	4592	d0307440804b104ff66f6b3d256745c19dde227b	4c7fb8be71bd622f04b9bcd9e4f5d4f305c98b63	Add 12/24-hour clock format preference
+pr4561	4561	4faa6c6174aca106ad8d9d46a87d5b2d9ec4f79f	d0307440804b104ff66f6b3d256745c19dde227b	fix: keep the full month when stepping a month date range
+pr4594	4594	b53d46683759d54b0294aa1d572ef9355d064524	4faa6c6174aca106ad8d9d46a87d5b2d9ec4f79f	Add dashboard link to mobile navigation
+pr4477	4477	1078c2d4a6cd66bc69e6f869e5650b0237ced411	a293101d3643a725a6a7f993040669dacb546b9b	feat(i18n): add `eloqnt lint` to catch translation errors
+pr4522	4522	2b6ac5a35cfab7a23c3e472817c844a4e3a3dd99	d4959bd427cc8b461dd3ba5e7f5da24ff0681839	fix(metrics): respect reduced motion in numeric counters
+pr4431	4431	9c384082a7d0a0726c96a16798978086705ac799	2b6ac5a35cfab7a23c3e472817c844a4e3a3dd99	feat(replays): Add next/previous navigation to session replays modal
+pr4503	4503	ab4254166152c4372610365c9a4de54bd5456d8a	9c384082a7d0a0726c96a16798978086705ac799	fix(replays): compute replay duration from full recording span
+pr4551	4551	2a9ff195d169cd05699cdfb30c019f9fdc075d71	ab4254166152c4372610365c9a4de54bd5456d8a	Add missing Turkish (tr-TR) translations
+pr4553	4553	21eab63b8179799c7b3db124dab16da1d10e8e00	2a9ff195d169cd05699cdfb30c019f9fdc075d71	fix: keep Redis-backed sessions alive instead of expiring after an hour
+pr4550	4550	71f488f52dc331b963fa6801e2f411c40058deab	21eab63b8179799c7b3db124dab16da1d10e8e00	fix(tracker): ignore clicks whose target is not an Element
+pr4538	4538	13ca2a6f1631cbf8e9db314572ca7a16561d41fb	c966d91263a020c833e0c2350091e348a43aed47	perf: share attribution computation across PostgreSQL dimensions
+pr4536	4536	a0d4ace9ea9e66cb6d4455b8dffcf28443769aa2	13ca2a6f1631cbf8e9db314572ca7a16561d41fb	perf: add explicit start-date bound to funnel steps
+pr4472	4472	e69496933a5202c608f1d88e686e000f6cc8300d	81895a9a53f049ec004b4a89e6f8bf3da82eddd3	fix: hide sidebar scrollbar when collapsed
+pr4533	4533	188b628cf050a63884c686b39af7de7235d83645	cfabb33f8a00d97d787301f8848fd4f6bffa17f3	wrap lavel in span to show the title
+pr4528	4528	fe19a4fbb4536cdfa6b4df984fa791a11e7cc6ed	2a5ef9d9e863e7cba6bfa5912325863fc7366565	Use correlated EXISTS for PostgreSQL session activity data
+pr4519	4519	42c5a53650657a09b0443af07bd96ea1f3408774	8b9ba7cce93d31777411de0e678a846bb9276fba	Add API integration test suite with Postgres and ClickHouse coverage
+pr4490	4490	d7bf253363e4f0cbacc9e9cfb00574cd571f547c	42c5a53650657a09b0443af07bd96ea1f3408774	Keep typed page paths selectable in reports
+pr4515	4515	950ae63f87e036ae7f26a54058edf56f0d671c31	d7bf253363e4f0cbacc9e9cfb00574cd571f547c	Add OAuth-protected MCP server with generated API client and OpenAPI contracts
+pr4511	4511	15a57f9e3466e973fb640576e8318af3762f5e2c	950ae63f87e036ae7f26a54058edf56f0d671c31	replace Waypoints icon with Link for URL
+pr4502	4502	f1c5b4f7bbf1f227fd20b60976b3c5f373f3f925	2709d8e8ea098734e3ed01b397cb568a5902f2a2	fix(teams): respect basePath in Manage teams menu link
+pr4450	4450	5ca2be75981e6907e763d789b0f0a7138b15cf20	f94a5cfc0234de2a401685783e0318bc7d920bdb	fix(2fa): gate two-factor auth when the encryption key is missing
+pr4447	4447	80a0bb3715165210ad57b8e024800a370f8e318c	6f5d0d2bc232283f1ed9f1a70d9ca6c7e814a53b	Fix funnel step editor crash on null event values
+pr4437	4437	79d62720b2855c47a296c0de6f28ebd76cd8d8c3	80a0bb3715165210ad57b8e024800a370f8e318c	fix(i18n): polish Traditional Chinese 2FA copy
+pr4434	4434	8a05dfee582049a6e62de11da03b79891ca9632b	e89956597bdbb24fde372d679b8bbdddb9bf9487	fix(funnel): add client-side validation to funnel window input
+pr4312	4312	7bbf3f8ff6b271a61c02a7d13ef6493d04ad0b52	9b41053d47263ef3a631be12bd12cba95db49d38	Add IRR currency and improve Persian (fa-IR) support
+pr4302	4302	0714ebdbe38592d1659a5d9030c078e3fb3c3d5f	7bbf3f8ff6b271a61c02a7d13ef6493d04ad0b52	Send credentials when fetching the web app manifest (crossorigin="use-credentials")
+pr4397	4397	08030db8361554a9eda9db9e9c8c562619fe2f29	0714ebdbe38592d1659a5d9030c078e3fb3c3d5f	fix: support ClickHouse 22 date formats
+pr4394	4394	c573a2bdb357f7d0e34dbead88b80a09875e923a	b70eda56e6219261b414253557e9f6b71b33ed28	Fix client IP resolution when CLIENT_IP_HEADER is set to x-forwarded-for
+pr4374	4374	5188b18cc4038a440ac6aa9982cbb270a2d9678c	c573a2bdb357f7d0e34dbead88b80a09875e923a	fix: dismiss session modals when clicking the side margins
+pr4392	4392	33ac648d1f6725b0dc9e1cdfb71af686539f0491	5188b18cc4038a440ac6aa9982cbb270a2d9678c	i18n: add missing pt-PT (European Portuguese) strings
+pr4402	4402	ed2c0804aebeeaf6dc2e7a2e0bbda9d48daa5083	33ac648d1f6725b0dc9e1cdfb71af686539f0491	fix: formatLongNumber shows billions ~1000x too large on metric tiles
+pr4387	4387	03ef78724b878d6f2f641257707e1c2140ff616d	934c028a5353c4dbd32dbb3e5f825b24956ab18e	fix(docker): drop bundled npm from runtime image to clear base-image CVEs
+pr4404	4404	58ee28a55ea81d8624370882774795d7a5c521f8	7db8c1e9795d50b7b53345f5c1d3589c5091774a	Validate website name and domain input on server side
+pr4381	4381	31c479cf5e56c47133ab4a0a3fb10e75b1b1857f	889b2b7952f831c2f857902c45dc6dc9e2adc434	Add Korean translations to sync english keys
+pr4365	4365	6af12977d1e0099ca6d89970c880a4d11bc33bd9	2575f11d2628e96a58747f7d07b57633dd984db4	fix(events): add GROUP BY to getEventDataEvents no-event relational branch (PostgreSQL 42803)
+pr4364	4364	0b0a784c76a80ba1cfcf195989b928fbc012b526	6af12977d1e0099ca6d89970c880a4d11bc33bd9	Add Spanish translations to sync with en-US.json keys
+pr4354	4354	0e598fb04046ee1b82885df71f88894b504541dc	f525898b797a7da54ce7a5b1017bd832b0dddfa0	Update de-DE.json
+pr4343	4343	91b31634e1b17c5931176c246140a3adbc5ee058	0e598fb04046ee1b82885df71f88894b504541dc	Run server as PID 1 in Docker to drop idle launcher processes. -30% RAM Usage
+pr4317	4317	e9925f2e4eb4b3ecb1fd49a99c24375470f9cda9	d659c5746b47cb81efc2b4dc6208a0ddd11d2d5a	Fix board share entity authorization
+pr3944	3944	c99ab3102ddbc035c8375d7b0dfd85cd6d4151c5	7621717d7fded2ba432a1d253ac679f0318ed409	Fix datagrid dropping query params on pagination
+pr4262	4262	caa200db29a08dab8ef40bd5f3277cb7be06f025	5306413bdb0ee503a427a16d251cb160f2248c66	feat: add a manual table / card view toggle to DataGrid
+pr4259	4259	1dda7bddcdc69f4828a02b38cd896c5d0fcd5d5f	caa200db29a08dab8ef40bd5f3277cb7be06f025	fix: keep hidden events hidden across date-range changes
+pr4142	4142	a48f5aad5f174a083be4ae1b3824cf485fb60a02	1dda7bddcdc69f4828a02b38cd896c5d0fcd5d5f	fix: make username login case-insensitive
+pr4140	4140	5e39485313a0ece04c0516d584541845aa7bb67b	a48f5aad5f174a083be4ae1b3824cf485fb60a02	fix: prevent NaN timestamps from breaking event charts in Firefox
+pr4236	4236	bbe105524dac79f7002077e1fcdb3aea7fce8fca	5e39485313a0ece04c0516d584541845aa7bb67b	fix: normalize autofill styles across browsers
+pr4257	4257	c7515ff230e9fb74cca7f9757ff180a2cf038046	bbe105524dac79f7002077e1fcdb3aea7fce8fca	fix: stabilize event chart colors per label
+pr4248	4248	aa9b6c0ca38e413fbc00dc95e14ec9b351f448b3	c20aede58670091e912910f482c8e14f4877459e	fix(tracker): track clicks on annotated containers + handle invalid pushState URLs
+aa1	-	cc276daa2fb3198445fed336a3921cbbbe9ea357	cc276daa2fb3198445fed336a3921cbbbe9ea357	A/A: the newest merged commit against itself
+aa2	-	cc276daa2fb3198445fed336a3921cbbbe9ea357	cc276daa2fb3198445fed336a3921cbbbe9ea357	A/A: the newest merged commit against itself
+aa3	-	cc276daa2fb3198445fed336a3921cbbbe9ea357	cc276daa2fb3198445fed336a3921cbbbe9ea357	A/A: the newest merged commit against itself
+aa4	-	cc276daa2fb3198445fed336a3921cbbbe9ea357	cc276daa2fb3198445fed336a3921cbbbe9ea357	A/A: the newest merged commit against itself
+aa5	-	cc276daa2fb3198445fed336a3921cbbbe9ea357	cc276daa2fb3198445fed336a3921cbbbe9ea357	A/A: the newest merged commit against itself

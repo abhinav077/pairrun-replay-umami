@@ -26,9 +26,23 @@ skip_re='(\.md$|\.mdx$|^docs/|^\.github/|\.test\.|\.spec\.|__tests__/|^e2e/|^tes
 first_parent=$(mktemp)
 git rev-list --first-parent HEAD -n 5000 > "$first_parent"
 
-gh pr list -R "$upstream" --state merged --base "$branch" --limit $((want * 4)) \
-  --json number,title,mergeCommit,files,commits \
-  --jq '.[] | [.number, .mergeCommit.oid, (.commits | length), ([.files[].path] | join(" ")), (.title | gsub("[\t\n]"; " "))] | @tsv' |
+owner=${upstream%%/*}
+name=${upstream#*/}
+# Newest merged first (by update time, close to merge order), 50 per page.
+gh api graphql --paginate -F owner="$owner" -F name="$name" -F branch="$branch" -f query='
+  query($owner: String!, $name: String!, $branch: String!, $endCursor: String) {
+    repository(owner: $owner, name: $name) {
+      pullRequests(states: MERGED, baseRefName: $branch, first: 50, after: $endCursor,
+                   orderBy: {field: UPDATED_AT, direction: DESC}) {
+        pageInfo { hasNextPage endCursor }
+        nodes { number title mergedAt mergeCommit { oid } commits { totalCount }
+                files(first: 100) { nodes { path } } }
+      }
+    }
+  }' --jq '.data.repository.pullRequests.nodes[]
+           | [.mergedAt, .number, .mergeCommit.oid, .commits.totalCount,
+              ([.files.nodes[].path] | join(" ")), (.title | gsub("[\t\n]"; " "))] | @tsv' |
+  head -n $((want * 6)) | sort -r | cut -f2- |
 {
   n=0
   newest=''
@@ -59,5 +73,6 @@ gh pr list -R "$upstream" --state merged --base "$branch" --limit $((want * 4)) 
   for i in $(seq 1 "$aa"); do
     printf 'aa%s\t-\t%s\t%s\t%s\n' "$i" "$newest" "$newest" "A/A: the newest merged commit against itself"
   done
+  [ "$n" -gt 0 ] || { echo "select-prs: no pull requests found" >&2; exit 1; }
   echo "select-prs: $n pull requests, $aa A/A pairs; skipped $skipped_files (only ignored files), $skipped_history (not on $branch's first-parent history)" >&2
 }
