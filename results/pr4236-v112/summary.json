@@ -1,0 +1,15 @@
+{
+  "id": "pr4236-v112",
+  "pr": "4236",
+  "base": "bbe105524dac79f7002077e1fcdb3aea7fce8fca",
+  "merged": "5e39485313a0ece04c0516d584541845aa7bb67b",
+  "b": "1973c3f07402154b5a8c5d4cd763d8b3c9bb0621",
+  "p": "92058fe3b13ac7ff8db307de63974406bac4aed6",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "run": "49488074348",
+  "attempt": "1",
+  "finished": "2026-12-15T07:38:01Z"
+}
