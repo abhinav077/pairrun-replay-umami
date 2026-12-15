@@ -1,0 +1,15 @@
+{
+  "id": "pr4387",
+  "pr": "4387",
+  "base": "03ef78724b878d6f2f641257707e1c2140ff616d",
+  "merged": "934c028a5353c4dbd32dbb3e5f825b24956ab18e",
+  "b": "4e317e6732180e2615a689bb24a1d74366673d54",
+  "p": "5c7e4e27a39396c73b60a9ed30e50d0fd3324213",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "Intel(R) Xeon(R) 6975P-C",
+  "run": "49401420567",
+  "attempt": "1",
+  "finished": "2026-12-15T02:56:44Z"
+}

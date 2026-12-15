@@ -1,0 +1,15 @@
+{
+  "id": "pr4738",
+  "pr": "4738",
+  "base": "22ca8380f2ef8a7f2b9eb96f987cdc6a7538984f",
+  "merged": "c4dd78b023e34137faebb28c0ca19ae1e21128d3",
+  "b": "a194bd2c83dbc7af24dbf5cd09af1614aa1c93f9",
+  "p": "4700cf090a84bd9ef82287ca707edd53c9274f34",
+  "outcome": "pass",
+  "exitCode": "0",
+  "mode": "full",
+  "cpu": "AMD EPYC 9V45 96-Core Processor",
+  "run": "49401420567",
+  "attempt": "1",
+  "finished": "2026-12-14T22:20:36Z"
+}
